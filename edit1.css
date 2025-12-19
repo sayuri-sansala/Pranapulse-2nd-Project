@@ -1,0 +1,101 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    background: url("b4.jpg") no-repeat center center fixed;
+    color: black;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    width: 80%;
+    max-width: 500px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.star-widget {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.star-widget input {
+    display: none;
+}
+
+.star-widget label {
+    font-size: 30px;
+    color: #ddd;
+    cursor: pointer;
+    transition: color 0.3s;
+    padding: 5px;
+}
+
+.star-widget label::before {
+    content: "\f005"; /* Unicode for solid star */
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+}
+
+
+.star-widget input:checked ~ label,
+.star-widget label:hover,
+.star-widget label:hover ~ label {
+    color: rgb(88, 232, 31);
+   
+}
+
+.name-box, .textarea, .choose_image {
+    margin: 10px 0;
+}
+
+textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    resize: none;
+}
+
+.choose_image input {
+    width: 100%;
+    padding: 10px;
+    background: #fff;
+    border-radius: 8px;
+    border: none;
+}
+
+.btn button {
+    display: inline-block;
+    padding: 12px 20px;
+    background: #1ebe31;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn button:hover {
+    background: #0f0f0f;
+}
+

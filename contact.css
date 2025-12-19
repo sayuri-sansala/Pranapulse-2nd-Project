@@ -1,0 +1,194 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: url(contact1.jpeg);
+    background-size: cover;
+}
+
+/* body::before {
+    opacity: 75%;
+} */
+
+.contact{
+    position: relative;
+    min-height: 100vh;
+    padding: 50px 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.contact .content{
+    max-width: 800px;
+    text-align: center;
+    position: absolute;
+    top: 50px;
+}
+
+.contact .content h1{
+    font-size: 48px;
+    font-weight: 800;
+    color: rgb(252, 247, 247);
+}
+
+.container{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.container .contactInfo{
+    width: 450px;
+    height: 380px;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    right: 58%;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+    padding: 20px;
+    border-radius: 15px; /* Optional: Rounds the corners */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Optional: Adds a shadow for better visibility */
+}
+
+.container .contactInfo .box{
+    position: relative;
+    padding: 20px 0;
+    display: flex;
+}
+
+.container .contactInfo .box .icon,
+.social-icons .icons {
+    display: flex; /* Ensures icons are centered */
+    justify-content: center;
+    align-items: center;
+    width: 50px; /* Circle width */
+    height: 50px; /* Circle height */
+    background-color: white; /* Circle background color */
+    border-radius: 50%; /* Makes the container circular */
+    font-size: 24px; /* Icon size */
+    color: #090909; /* Icon color */
+    transition: all 0.3s ease; /* Smooth hover effect */                                    
+   
+}
+
+/* Adding hover effect for the icons */
+.container .contactInfo .box .icon:hover,
+.social-icons .icons:hover {
+    background-color: #83ced4; /* Change circle color on hover */
+    color: white; /* Change icon color on hover */
+    transform: scale(1.1); /* Slightly enlarge the icon on hover */
+}
+
+/* Spacing for social icons */
+.social-icons .icons {
+    margin: 0 10px;
+}
+
+.social-icons {
+    display: flex; 
+    padding-top: 35px;
+    padding-right: 50px;
+}
+
+
+.container .contactInfo .box .text{
+    display: flex;
+    margin-left: 20px;
+    font-size: 18px;
+    color: rgb(254, 253, 253);
+    flex-direction: column;
+    font-weight: 300px;
+    font-weight: bold;
+}
+
+.container .contactInfo .box .text p:hover{
+    font-size: 22px;
+}
+
+.container .contactInfo .box .text h3{
+    font-weight: 800;
+    color: rgb(130, 227, 234);
+}
+
+.contactForm{
+    width: 26%;
+    padding: 40px;
+    background-color: white;
+    border-radius: 1%;
+    left: 60%;
+    position: absolute;
+}
+
+.contactForm h2{
+    font-size: 30px;
+    color: black;
+    font-weight: 500;
+}
+
+.contactForm .inputBox{
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 5%;
+}
+
+.contactForm .inputBox input,
+.contactForm .inputBox textarea
+{
+    width: 100%;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 2px solid black;
+    outline: none;
+}
+
+.contactForm .inputBox span{
+    position: absolute;
+    left: 0; 
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    pointer-events: none;
+    transition: 0.5s;
+    color:rgb(16, 16, 16);
+} 
+
+.contactForm .inputBox input:focus ~ span,
+.contactForm .inputBox input:valid ~ span,
+.contactForm .inputBox textarea:focus ~ span,
+.contactForm .inputBox textarea:valid ~ span
+{
+    color: #9a4b4b;
+    font-size: 12px;
+    transform: translateY(-20px);
+}
+
+.contactForm .inputBox input[type="submit"]
+{
+    width: 100px;
+    background-color: rgb(89, 189, 189);
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+.contactForm .inputBox input[type="submit"]:hover{
+    background-color: rgb(13, 158, 158);
+    color: #060606;
+    transform: scale(1.1);
+}
+
+

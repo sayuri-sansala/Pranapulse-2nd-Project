@@ -1,0 +1,84 @@
+h4{
+    font-size: 34px;
+    text-align: center;
+    padding: 2px;
+    background-color: #f4f4f4;
+    border-radius: 5px;
+    
+}
+
+h4:hover{
+    background-color: #99cc66;
+    box-shadow: rgb(16, 16, 66);
+}
+
+/* Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 18px;
+    text-align: left;
+    background-color: #cae4c5;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Table Header */
+th {
+    background: linear-gradient(to bottom,rgb(88, 232, 31), #254222);
+    color: white;
+    padding: 12px;
+    text-transform: uppercase;
+}
+
+/* Table Rows */
+td, th {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+/* Alternate Row Color */
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+/* Hover Effect */
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Button Styling */
+.button {
+    display: inline-block;
+    padding: 8px 14px;
+    font-size: 16px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+img{
+     max-width: 70px;
+    max-height: 70px;
+    height: auto;
+    width: auto;
+    border-radius: 5px; /* Optional: adds rounded corners */
+  
+}
+
+
+/* Delete Button */
+.delete-btn {
+    background-color: #99cc66; 
+    border-radius: 5px;
+    padding: 5px 20px;
+}
+
+.delete-btn:hover {
+    background-color: #c82333;
+}

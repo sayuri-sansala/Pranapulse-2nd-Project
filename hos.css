@@ -1,0 +1,81 @@
+  body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-image: url('hosbac.png');
+      background-size: cover;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 50px auto;
+      padding: 30px;
+     /* backdrop-filter: blur(10px);    */
+      background: rgba(9, 9, 9, 0.2);  /* Transparent background using RGBA  */ 
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    }
+
+    .icon {
+    width: 32px;
+    height: 32px;
+    vertical-align: middle;
+    margin-right: 10px;
+    }
+
+    
+    h1 {
+      text-align: center;
+      color: #2e7d32;
+      font-size: 2em;
+      margin-bottom: 40px;
+    }
+
+    .hospital-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .hospital-card {
+      background: #ffffff;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .hospital-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    }
+
+    .hospital-card h2 {
+      color: #1b5e20;
+      font-size: 1.2em;
+      margin-bottom: 10px;
+    }
+
+    .hospital-card p {
+      margin: 5px 0;
+      color: #444;
+    }
+
+    .hospital-card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #2e7d32;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hospital-card a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 20px;
+        padding: 15px;
+      }
+    }

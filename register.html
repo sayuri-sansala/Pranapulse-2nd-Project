@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registarionhome</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-image: url("images/reghome..jpg"); 
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      color: #fff;
+      text-align: center;
+      backdrop-filter: blur(6px);
+    }
+
+    .overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.5);
+      z-index: 0;
+    }
+
+    .welcome-container {
+      position: relative;
+      z-index: 1;
+      padding: 40px;
+      border-radius: 10px;
+      max-width: 600px;
+    }
+
+    .welcome-container h1 {
+      font-size: 45px;
+      margin-bottom: 20px;
+    }
+
+    .welcome-container p {
+      font-size: 20px;
+      margin-bottom: 30px;
+    }
+
+    .role-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 15px 30px;
+      font-size: 18px;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+      font-weight: bold;
+    }
+
+    .supplier {
+      background-color: #254222;
+      color: white;
+    }
+
+    .supplier:hover {
+      background-color: #218838;
+    }
+
+    .customer {
+      background-color: #2b0f0f;
+      color: white;
+    }
+
+    .customer:hover {
+      background-color: red;
+    }
+  </style>
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="welcome-container">
+    <h1>Welcome to ප්‍රාණPulse!</h1>
+    <p>Are you here to supply or to buy?</p>
+    <div class="role-buttons">
+      <a href="supplier.php" class="btn supplier">I'm a Supplier</a>
+      <a href="customer.php" class="btn customer">I'm a Customer</a>
+    </div>
+  </div>
+</body>
+</html>

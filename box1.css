@@ -1,0 +1,286 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    display: grid;
+    height: 100%;
+    place-items: center;
+    text-align: center;
+    background: url("contact2.jpeg") no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* comment box */
+
+.container{
+    position: relative;
+    width: 400px;
+    background: #0e0e0e;
+    padding: 20px 30px;
+    border: 1px solid #1ebe31;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* bottom: 120px;
+    position: absolute;  */
+}
+.container .edit{
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    font-size: 16px;
+    color: #2ae6f4;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.container .edit:hover{
+    text-decoration: underline;
+}
+
+.container .post{
+    display: none;
+}
+
+.container .text{
+    font-size: 25px;
+    color: #54b0df;
+    font-weight: 600;
+}
+
+.container .star-widget input{
+    display: none;
+}
+
+.star-widget {
+    
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    gap: 5px; /* Add space between stars */
+    width: 100%;
+}
+
+.star-widget input {
+    display: none; /* Hide the radio buttons */
+}
+ 
+.star-widget label{
+    font-size: 30px;
+    color: #444;
+    padding: 10px;
+
+    transition: all 0.2s ease;
+    cursor: pointer;
+} 
+
+input:not(:checked) ~ label:hover,
+input:not(:checked) ~ label:hover~label{
+    color: rgb(88, 232, 31);
+}
+
+input:checked ~ label{
+    color: rgb(88, 232, 31);
+}
+
+
+input#rate-5:checked ~ label{
+    color: rgb(88, 232, 31);
+    text-shadow: 0 0 20px #952;
+}
+
+/* Form Styling */
+/* form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin-top: 20px;
+} */
+
+#rate-1:checked ~ form header:before{
+    content: "Not satisfied";
+    display: inline-flex;
+    align-items: center;;
+    
+}
+
+
+#rate-2:checked ~ form header:before{
+    content: "Average";
+}
+
+
+#rate-3:checked ~ form header:before{
+    content: "Satisfied";
+}
+
+
+#rate-4:checked ~ form header:before{
+    content: "Good";
+}
+
+
+#rate-5:checked ~ form header:before{
+    content: "Superb!!";
+}
+
+.container form{
+    display: none;
+}
+
+input:checked ~ form{
+    display: block;
+}
+
+
+.choose_image {
+    width: 100%;
+    border: 1px solid #1ebe31;
+    background: #222; /* Match textarea background */
+    padding: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 40px; /* Smaller box */
+}
+
+.choose_image input[type="file"] {
+    width: 100%; /* Make it take full width */
+    height: 30px; /* Set height */
+    background: transparent;
+    
+    color: #fff; /* Text color */
+    cursor: pointer; /* Pointer cursor to indicate interactivity */
+    padding: 5px 10px; /* Padding for aesthetics */
+    display: block; /* Make the file input display properly */
+    font-size: 14px; /* Adjust font size if necessary */
+}
+
+.choose_image input[type="file"]::-webkit-file-upload-button {
+    background-color: #99cc66; /* Optional: button color */
+    color: white; /* Button text color */
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.choose_image input[type="file"]::-webkit-file-upload-button:hover {
+    background-color: #13bb43; /* Optional: Hover color */
+}
+
+
+
+.name-box {
+    width: 100%;
+    border: 1px solid #1ebe31;
+    background: #222; /* Match textarea background */
+    padding: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    height: 40px; /* Smaller box */
+}
+
+.name-box textarea {
+    width: 100%;
+    height: 100%; /* Match height of the box */
+    background: transparent;
+    border: none;
+    outline: none;
+    color: #0e962a;
+    font-size: 17px;
+    padding: 10px;
+    resize: none; /* Prevent resizing */
+}
+
+.name-box textarea::placeholder {
+    color: #aaa; /* Ensure placeholder is visible */
+    opacity: 1;
+}
+
+
+.name-box input::placeholder {
+    color: #aaa; /* Ensure placeholder is visible */
+    opacity: 1;
+}
+
+
+.name-box input::placeholder {
+    color: #aaa; /* Ensure placeholder is visible */
+    opacity: 1; /* Fix placeholder visibility */
+}
+
+
+form header{
+    /* width: 100%; */
+    display: inline-block; /* Ensure it behaves like text */
+    width: auto; /* Let it take only as much space as needed */
+    font-size: 25px;
+    color: rgb(88, 232, 31);
+    font-weight: 500;
+    margin: 5px 0 20px 0;
+    text-align: center;
+    transition: all 0.2s ease;
+}
+
+form .textarea{
+    height: 100px;
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid #1ebe31;
+    /* border: 1px solid white; */
+     border-radius: 5px;
+} 
+
+
+form .textarea textarea{
+    height: 100%;
+    width: 100%;
+    outline: none;
+    color: #eee;
+    border: 1px solid #333;
+    background: #222;
+    padding: 10px;
+    font-size: 17px;
+    resize: none;
+} 
+
+
+form .btn button{
+    height: 100%;
+    width: 100px;
+    border: 1px solid #444444; 
+    outline: none;
+    background-color: #ece2b1;
+    color: black;
+    font-size: 17px;
+    font-weight: 500;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 5px;
+    border: 1px solid #1ebe31;
+    position: relative;
+    top: 10px;
+    padding: 10px;
+}  
+
+form .btn button:hover{
+    background: #99cc66;
+    border: 1px solid #dbebf0;
+}
+
+
+
+
+
+

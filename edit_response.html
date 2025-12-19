@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <link rel="stylesheet" href="edit1.css">
+    <title>Edit Response</title>
+</head>
+<body>
+<div class="container">
+    <h1>Edit Your Response</h1>
+    <form action="" method="POST" enctype="multipart/form-data">
+        <div class="star-widget">
+            <input type="radio" name="rate" id="rate-5" value="5" >
+            <label for="rate-5" class="fas fa-star"></label>
+            <input type="radio" name="rate" id="rate-4" value="4" >
+            <label for="rate-4" class="fas fa-star"></label>
+            <input type="radio" name="rate" id="rate-3" value="3" >
+            <label for="rate-3" class="fas fa-star"></label>
+            <input type="radio" name="rate" id="rate-2" value="2" >
+            <label for="rate-2" class="fas fa-star"></label>
+            <input type="radio" name="rate" id="rate-1" value="1" >
+            <label for="rate-1" class="fas fa-star"></label>
+        </div>
+        <input type="hidden" name="rating" id="rating-value" value="<?php echo $response['rating']; ?>">
+
+        <div class="choose_image">
+            <input type="file" name="image" id="image">
+        </div>
+
+        <div class="name-box">
+            <textarea name="name" placeholder="Enter your Name....">name</textarea>
+        </div>
+
+        <div class="textarea">
+            <textarea name="comment" placeholder="Describe your experience....">comment</textarea>
+        </div>
+
+        <div class="btn">
+            <button type="submit" name="update">Update</button>
+        </div>
+    </form>
+</div>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const ratings = document.querySelectorAll(".star-widget input");
+        const ratingValueInput = document.getElementById("rating-value");
+
+        ratings.forEach((radio) => {
+            radio.addEventListener("change", function () {
+                ratingValueInput.value = this.value;
+            });
+        });
+    });
+</script>
+</body>
+</html>
